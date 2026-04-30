@@ -321,7 +321,7 @@ export const products: Product[] = [
       'https://images.unsplash.com/photo-1549465220-1a8b9238f067?w=600&h=600&fit=crop&q=80',
     ],
     sizes: [],
-    description: 'Your Club Stash digital gift card. Send the gift of sports kit to someone special.',
+    description: 'PSW digital gift card. Send the gift of sports kit to someone special.',
     inStock: true,
   },
   {
@@ -335,7 +335,7 @@ export const products: Product[] = [
       'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=600&fit=crop&q=80',
     ],
     sizes: [],
-    description: 'Your Club Stash digital gift card. Perfect for birthdays and celebrations.',
+    description: 'PSW digital gift card. Perfect for birthdays and celebrations.',
     badge: 'featured',
     inStock: true,
   },

@@ -1,6 +1,6 @@
-# Your Club Stash
+# Premium Sports Wear
 
-Next.js storefront + admin panel for Your Club Stash.
+Next.js storefront + admin panel for PSW.
 
 ## Admin Auth Stack
 
@@ -46,7 +46,7 @@ npm run admin:hash-password -- "YourStrongPassword123!"
 ```sql
 insert into public.admin_users (email, full_name, role, password_hash)
 values (
-	'admin@yourclubstash.co.uk',
+	'admin@psw.pk',
 	'Super Admin',
 	'super-admin',
 	'$2b$12$replace_with_output_from_hash_command'

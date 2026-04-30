@@ -104,7 +104,7 @@ export function Footer() {
               Premium Sports Wear
             </h4>
             <p className="text-[12px] text-white/50 leading-relaxed">
-              UK-based supplier of premium activewear, leisurewear, and sporting goods for sports clubs, schools, businesses, and charities.
+              PSW supplier of premium activewear, leisurewear, and sporting goods for sports clubs, schools, businesses, and charities.
             </p>
             {/* Social */}
             <div className="flex gap-4 mt-5">

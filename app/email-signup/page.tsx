@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 
-export const metadata: Metadata = { title: 'Email Signup', description: 'Join the Your Club Stash mailing list for exclusive offers and new arrivals.' };
+export const metadata: Metadata = { title: 'Email Signup', description: 'Join the PSW mailing list for exclusive offers and new arrivals.' };
 
 export default function EmailSignupPage() {
   return (
@@ -15,7 +15,7 @@ export default function EmailSignupPage() {
           <input type="email" placeholder="Email address" className="w-full px-4 py-3 bg-surface-alt rounded-xl border border-border focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none text-sm" />
           <label className="flex items-start gap-2 text-xs text-muted text-left">
             <input type="checkbox" className="mt-0.5 rounded" />
-            I agree to receive marketing emails from Your Club Stash. You can unsubscribe at any time.
+            I agree to receive marketing emails from PSW. You can unsubscribe at any time.
           </label>
           <button type="submit" className="w-full py-4 bg-accent text-white font-[var(--font-heading)] text-lg font-bold uppercase rounded-xl hover:bg-accent-dark transition-colors">
             Join Here!

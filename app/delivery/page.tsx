@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 
-export const metadata: Metadata = { title: 'Delivery Information', description: 'Delivery options and timescales for Your Club Stash orders.' };
+export const metadata: Metadata = { title: 'Delivery Information', description: 'Delivery options and timescales for PSW orders.' };
 
 export default function DeliveryPage() {
   return (

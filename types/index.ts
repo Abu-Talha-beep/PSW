@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════
-// TYPE DEFINITIONS — Your Club Stash
+// TYPE DEFINITIONS — PSW
 // ═══════════════════════════════════════════
 
 export interface Product {

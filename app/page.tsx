@@ -30,7 +30,7 @@ export default async function HomePage() {
           </Link>
         </div>
 
-        <ProductGrid products={featuredProducts.slice(0, 4)} columns={4} />
+        <ProductGrid products={featuredProducts} columns={4} />
 
         <div className="mt-10 md:hidden flex justify-center">
           <Link

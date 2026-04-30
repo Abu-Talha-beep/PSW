@@ -3,7 +3,7 @@ import { TreePine, Users, Award, Heart } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn Premium Sports Wear — UK-based supplier of high-quality sports kit for clubs and schools',
+  description: 'Learn about Premium Sports Wear — PSW supplier of high-quality sports kit for clubs and schools',
 };
 
 export default function AboutPage() {
@@ -12,9 +12,9 @@ export default function AboutPage() {
       {/* Hero */}
       <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-primary to-accent p-10 sm:p-16 mb-16">
         <div className="relative z-10 max-w-2xl">
-          <h1 className="font-[var(--font-heading)] text-4xl md:text-6xl font-bold text-white uppercase">About Your Club Stash</h1>
+          <h1 className="font-[var(--font-heading)] text-4xl md:text-6xl font-bold text-white uppercase">About Premium Sports Wear</h1>
           <p className="text-white/80 mt-4 text-lg leading-relaxed">
-            We&apos;re a UK-based supplier of activewear, leisurewear, and sporting goods.
+            We&apos;re a PSW supplier of activewear, leisurewear, and sporting goods.
             Our mission is to provide high-quality, affordable kit for sports clubs, schools,
             businesses, and charities nationwide.
           </p>

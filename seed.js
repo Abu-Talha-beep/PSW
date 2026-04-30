@@ -14,7 +14,7 @@ const supabase = createClient(
 );
 
 async function seed() {
-  console.log('🌱 Seeding Your Club Stash database...\n');
+  console.log('🌱 Seeding PSW database...\n');
   let hadErrors = false;
 
   // ── CATEGORIES ──

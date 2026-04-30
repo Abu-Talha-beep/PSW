@@ -4,7 +4,7 @@ import { getProductsByCategoryAsync } from '@/lib/data/products';
 import { ProductGrid } from '@/components/shop/ProductGrid';
 import Link from 'next/link';
 
-export const metadata: Metadata = { title: 'Gift Cards', description: 'Give the gift of sports kit with Your Club Stash digital gift cards.' };
+export const metadata: Metadata = { title: 'Gift Cards', description: 'Give the gift of sports kit with PSW digital gift cards.' };
 
 export default async function GiftCardsPage() {
   const products = await getProductsByCategoryAsync('gift-cards');

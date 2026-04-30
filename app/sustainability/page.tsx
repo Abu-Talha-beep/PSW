@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Sustainability',
-  description: 'Our commitment to sustainability — a tree for every order at Your Club Stash.',
+  description: 'Our commitment to sustainability — a tree for every order at PSW.',
 };
 
 export default function SustainabilityPage() {
@@ -15,7 +15,7 @@ export default function SustainabilityPage() {
       </div>
       <div className="prose max-w-none text-muted leading-relaxed space-y-6">
         <h2 className="font-[var(--font-heading)] text-2xl font-bold text-primary uppercase">A Tree for Every Order</h2>
-        <p>At Your Club Stash, we believe in giving back. That&apos;s why we plant a tree for every single order placed through our website. Through our partnership with leading reforestation charities, we&apos;ve planted over 10,000 trees worldwide.</p>
+        <p>At PSW, we believe in giving back. That&apos;s why we plant a tree for every single order placed through our website. Through our partnership with leading reforestation charities, we&apos;ve planted over 10,000 trees worldwide.</p>
         <h2 className="font-[var(--font-heading)] text-2xl font-bold text-primary uppercase">Eco-Friendly Materials</h2>
         <p>We&apos;re continuously working to increase the proportion of recycled and sustainable materials in our product range. Many of our garments now feature recycled polyester, organic cotton, and water-based inks.</p>
         <h2 className="font-[var(--font-heading)] text-2xl font-bold text-primary uppercase">Packaging</h2>

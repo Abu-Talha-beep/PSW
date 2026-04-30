@@ -34,7 +34,6 @@ export const footerLinks = {
     { label: 'Contact Us', href: '/contact-us' },
   ],
   legal: [
-    { label: 'Returns Policy', href: '/returns-policy' },
     { label: 'Terms & Conditions', href: '/terms' },
     { label: 'Privacy Policy', href: '/privacy-policy' },
   ],
